@@ -1,6 +1,6 @@
 import streamlit as st
 import plotly.express as px
-from src.comun import iniciar,partidos
+from src.comun import iniciar,partidos,pie_pagina
 iniciar('Explorar')
 d=partidos(); st.write('Consulta y analiza partidos históricos de la NBA.')
 a,b,c=st.columns(3)
@@ -20,3 +20,5 @@ a,b=st.columns(2)
 v=d.ganador.value_counts().head(10).rename_axis('Equipo').reset_index(name='Victorias'); t=d.groupby('temporada',as_index=False).puntos_totales.mean()
 a.plotly_chart(px.bar(v,x='Equipo',y='Victorias',title='Victorias registradas',color_discrete_sequence=['#FF7A00']),use_container_width=True)
 b.plotly_chart(px.line(t,x='temporada',y='puntos_totales',markers=True,title='Puntos totales promedio por temporada',color_discrete_sequence=['#FF7A00']),use_container_width=True)
+
+pie_pagina()

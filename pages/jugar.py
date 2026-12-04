@@ -1,6 +1,6 @@
 from datetime import datetime
 import streamlit as st
-from src.comun import iniciar,jugadores
+from src.comun import iniciar,jugadores,pie_pagina
 from src.juego import generar,NIVELES
 iniciar('Jugar'); st.header('Adivina el jugador')
 st.write('Identifica al jugador a partir de una actuación real. Elige una opción y confirma. No hay límite de tiempo.')
@@ -32,3 +32,5 @@ if g['confirmada']:
             g['terminada']=True; st.session_state.historial.append({'fecha':datetime.now().isoformat(timespec='seconds'),'nivel':g['nivel'],'aciertos':g['aciertos'],'preguntas':n,'puntaje':g['aciertos']*p,'maximo':n*p})
         else: g['i']+=1; g['confirmada']=False
         st.rerun()
+
+pie_pagina()

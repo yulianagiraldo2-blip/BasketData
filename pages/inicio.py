@@ -1,5 +1,5 @@
 import streamlit as st
-from src.comun import iniciar,partidos,ROOT
+from src.comun import iniciar,partidos,ROOT,pie_pagina
 iniciar('Inicio')
 st.image(str(ROOT/'assets/banner.png'),use_container_width=True)
 st.header('Bienvenido a BasketData')
@@ -32,3 +32,5 @@ with col_texto:
 
 st.divider()
 st.subheader('Créditos y licencias'); st.markdown('Fuente: [NBA Games — Nathan Lauga, Kaggle](https://www.kaggle.com/datasets/nathanlauga/nba-games). Licencia pendiente de confirmación.')
+
+pie_pagina()

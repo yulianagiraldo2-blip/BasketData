@@ -30,3 +30,21 @@ def iniciar(titulo):
                      label='Mis datos', icon='👤')
 
     st.title(titulo)
+
+
+def pie_pagina():
+    st.divider()
+    st.markdown(
+        """
+        <div style="text-align: center; color: #999999;
+                    font-size: 14px; padding: 15px 0;">
+            © 2026 Yuliana Giraldo · BasketData ·
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es"
+               target="_blank"
+               style="color: #FF7A00;">
+                Creative Commons BY-SA 4.0
+            </a>
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
