@@ -10,5 +10,25 @@ for col,path,label,desc in zip(st.columns(3),['pages/explorar.py','pages/jugar.p
     with col:
         with st.container(border=True):
             st.subheader(label); st.write(desc); st.page_link(path,label='Abrir '+label)
-st.subheader('Acerca de'); st.write('Proyecto académico de análisis de datos deportivos realizado por Yuliana Giraldo.')
+st.divider()
+st.header("Acerca de mí")
+
+col_foto, col_texto = st.columns([1, 3], gap="large")
+
+with col_foto:
+    st.image(
+        str(ROOT / "assets/foto_estudiante_1.jpg"),
+        width=275
+    )
+
+with col_texto:
+    st.subheader("Yuliana Giraldo")
+    st.caption("Estudiante de Ingeniería Industrial · UDEA")
+    st.write(
+        "Soy una estudiante centrada en las metas propuestas "
+        "y capaz de encontrar soluciones a la brevedad. "
+        "Busco nuevos retos para adquirir nuevas experiencias."
+    )
+
+st.divider()
 st.subheader('Créditos y licencias'); st.markdown('Fuente: [NBA Games — Nathan Lauga, Kaggle](https://www.kaggle.com/datasets/nathanlauga/nba-games). Licencia pendiente de confirmación.')
