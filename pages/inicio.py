@@ -31,6 +31,6 @@ with col_texto:
     )
 
 st.divider()
-st.subheader('Créditos y licencias'); st.markdown('Fuente: [NBA Games — Nathan Lauga, Kaggle](https://www.kaggle.com/datasets/nathanlauga/nba-games). Licencia pendiente de confirmación.')
+st.subheader('Créditos'); st.markdown('Fuente: [NBA Games — Nathan Lauga, Kaggle](https://www.kaggle.com/datasets/nathanlauga/nba-games).')
 
 pie_pagina()

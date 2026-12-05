@@ -1,10 +1,8 @@
-
-
-\# BasketData 🏀
+BasketData 🏀
 
 
 
-\## Descripción del proyecto
+Descripción del proyecto
 
 
 
@@ -12,7 +10,7 @@ BasketData es una aplicación académica interactiva desarrollada en Python y St
 
 
 
-\## Objetivo
+Objetivo
 
 
 
@@ -20,7 +18,7 @@ Facilitar la exploración de estadísticas deportivas y fortalecer el conocimien
 
 
 
-\## Funcionalidades
+Funcionalidades
 
 
 
@@ -34,7 +32,7 @@ Facilitar la exploración de estadísticas deportivas y fortalecer el conocimien
 
 
 
-\## Niveles del juego
+Niveles del juego
 
 
 
@@ -50,7 +48,7 @@ Facilitar la exploración de estadísticas deportivas y fortalecer el conocimien
 
 
 
-\## Tecnologías utilizadas
+Tecnologías utilizadas
 
 
 
@@ -72,7 +70,7 @@ Facilitar la exploración de estadísticas deportivas y fortalecer el conocimien
 
 
 
-\## Estructura del proyecto
+Estructura del proyecto
 
 
 
@@ -102,7 +100,7 @@ Facilitar la exploración de estadísticas deportivas y fortalecer el conocimien
 
 
 
-\## Instalación en Windows mediante Git Bash
+Instalación en Windows mediante Git Bash
 
 
 
@@ -114,7 +112,7 @@ Facilitar la exploración de estadísticas deportivas y fortalecer el conocimien
 
 
 
-\## Ejecutar la aplicación
+Ejecutar la aplicación
 
 
 
@@ -122,7 +120,7 @@ Facilitar la exploración de estadísticas deportivas y fortalecer el conocimien
 
 
 
-\## Ejecutar las pruebas
+Ejecutar las pruebas
 
 
 
@@ -130,7 +128,7 @@ Facilitar la exploración de estadísticas deportivas y fortalecer el conocimien
 
 
 
-\## Procesamiento de datos
+Procesamiento de datos
 
 
 
@@ -142,7 +140,7 @@ Facilitar la exploración de estadísticas deportivas y fortalecer el conocimien
 
 
 
-\## Fuente de los datos
+Fuente de los datos
 
 
 
@@ -155,6 +153,4 @@ https://www.kaggle.com/datasets/nathanlauga/nba-games
 
 
 Proyecto con fines académicos y educativos. La redistribución de los datos está sujeta a las condiciones de su licencia original.
-
-
 
